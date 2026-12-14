@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fleek Operator | Your AI crew, under your control</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#050510;--card:#10101f;--line:#25254a;--ink:#f4f4fb;--mute:#9a9ab8;--teal:#16f2c0;--grad:linear-gradient(90deg,#14b8ff,#0f6cfb,#8b2fe0)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:1rem/1.65 Inter,system-ui,sans-serif}
+.wrap{max-width:1100px;margin:auto;padding-left:22px;padding-right:22px}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.08}
+h1{font-size:clamp(2.6rem,8vw,5.6rem)}
+h2{font-size:clamp(1.8rem,4.5vw,3rem);margin-bottom:18px}
+h1 span{display:block;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+p{color:var(--mute);max-width:62ch}
+nav{display:flex;flex-wrap:wrap;gap:18px;align-items:center;padding-top:18px;padding-bottom:18px}
+nav b{margin-right:auto;font:700 1.25rem "Space Grotesk",sans-serif}
+nav a{color:var(--mute);text-decoration:none}
+.btn{display:inline-block;background:linear-gradient(90deg,#0f6cfb,#8b2fe0);color:#fff;border:0;border-radius:99px;padding:13px 26px;font:600 1rem Inter,sans-serif;cursor:pointer;text-decoration:none}
+header{padding:80px 0;background:radial-gradient(ellipse at 80% 20%,#14205a66,transparent 60%)}
+header p{margin:24px 0 30px;font-size:1.15rem}
+section{padding-top:64px;padding-bottom:64px;border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card small{display:block;color:var(--teal);margin-bottom:6px}
+ol{padding-left:20px;color:var(--mute)}li{padding:6px 0}
+details{border-top:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:600}
+form{display:grid;gap:14px;max-width:620px;margin-top:24px}
+label{display:grid;gap:6px;font-weight:600}
+input,select,textarea{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:13px;font:inherit}
+:focus-visible{outline:2px solid var(--teal)}
+footer{padding-top:32px;padding-bottom:32px;color:var(--mute);border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<nav class="wrap"><b>Fleek Operator</b><a href="#crew">The crew</a><a href="#install">Done for you</a><a href="#apply">Apply</a></nav>
+<header><div class="wrap">
+<h1>You run the business.<span>Your AI crew runs the chase.</span></h1>
+<p>Fleek Operator is being built in Nairobi to handle enquiries, bookings, follow-ups and content. You set the rules and approve what goes out.</p>
+<a class="btn" href="#apply">Tell us your first job</a>
+</div></header>
+
+<section id="crew" class="wrap">
+<h2>Meet the crew</h2>
+<p>One operator hands each job to a specialist. These are the planned roles.</p>
+<div class="grid">
+<div class="card"><small>Reception</small><h3>Karibu</h3><p>Greets callers and chats, takes details, passes people to your staff.</p></div>
+<div class="card"><small>Sales</small><h3>Soko</h3><p>Qualifies enquiries and drafts quotes from your approved prices.</p></div>
+<div class="card"><small>Appointments</small><h3>Saa</h3><p>Checks the slot is free, books it and reminds the customer.</p></div>
+<div class="card"><small>Leads</small><h3>Tafuta</h3><p>Gathers enquiries from your forms and channels into one list.</p></div>
+<div class="card"><small>Follow-up</small><h3>Kumbusha</h3><p>Chases quiet quotes, only with customers you may contact.</p></div>
+<div class="card"><small>Content</small><h3>Sauti</h3><p>Drafts posts in your voice for you to approve.</p></div>
+</div>
+</section>
+
+<section id="install" class="wrap">
+<h2>Want it set up for you?</h2>
+<p>While the platform is in development, our team can set up enquiry, booking and follow-up workflows for your business.</p>
+<ol><li>You tell us what you sell and what slips through.</li><li>We agree the scope and a price in shillings before any payment.</li><li>We set it up and test it with you.</li><li>You approve what reaches customers.</li></ol>
+</section>
+
+<section class="wrap">
+<h2>Before you apply</h2>
+<details><summary>Is Fleek Operator ready to buy?</summary><p>No. The platform is still being built. Setup work is scoped and quoted separately.</p></details>
+<details><summary>Will messages go out without my approval?</summary><p>Customer messages are designed to wait for you unless you explicitly allow a low-risk one, such as a reminder.</p></details>
+<details><summary>Do I pay to apply?</summary><p>No.</p></details>
+</section>
+
+<section id="apply" class="wrap">
+<h2>What would you hand off first?</h2>
+<p>This opens WhatsApp with your answers filled in. Nothing reaches us until you press send there.</p>
+<form id="f">
+<label>Your name<input name="Name" required></label>
+<label>Business and what you sell<input name="Business" required></label>
+<label>First job to hand off<select name="First job"><option>Answering enquiries</option><option>Booking appointments</option><option>Following up quotes</option><option>Creating content</option></select></label>
+<label>What happens today when it isn’t done?<textarea name="Today" rows="3"></textarea></label>
+<button class="btn">Continue in WhatsApp</button>
+</form>
+</section>
+<footer class="wrap">Fleektech, Moi Avenue, Stanbank Building, 3rd Floor, Room 10, Nairobi. +254 758 175 057</footer>
+<script>
+f.onsubmit=e=>{
+  e.preventDefault();
+  const text="Fleek Operator application\n"+[...new FormData(f)].map(([k,v])=>k+": "+v).join("\n");
+  location.href="https://wa.me/254758175057?text="+encodeURIComponent(text);
+};
+</script>
+</body>
+</html>
